@@ -1,0 +1,51 @@
+{
+  "name": "@upstate-web/d1-readonly-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that exposes read-only SQL queries against Cloudflare D1 — with write-blocking. Lets AI coding agents read your database safely without risking DROP TABLE, INSERT, UPDATE, DELETE, ALTER, or any other mutation.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cloudflare",
+    "d1",
+    "sql",
+    "readonly",
+    "database",
+    "claude",
+    "anthropic",
+    "agent",
+    "safety"
+  ],
+  "homepage": "https://github.com/upstate-web-co/d1-readonly-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/upstate-web-co/d1-readonly-mcp/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/upstate-web-co/d1-readonly-mcp.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Upstate Web Co.",
+    "url": "https://upstate-web.com"
+  },
+  "type": "module",
+  "bin": {
+    "d1-readonly-mcp": "server.js"
+  },
+  "files": [
+    "server.js",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
